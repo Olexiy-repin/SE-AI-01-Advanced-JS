@@ -48,7 +48,7 @@ const onSearchFormSubmit = async event => {
 
     refs.galleryList.innerHTML = '';
     refs.preloader.classList.add('is-active');
-    page = 20;
+    page = 1;
     refs.loadMoreBtn.classList.add('is-hidden');
     refs.loadMoreBtn.removeEventListener('click', onLoadMoreBtnClick);
 
